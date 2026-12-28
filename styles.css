@@ -136,6 +136,9 @@ textarea { min-height: 110px; resize: vertical; }
 .table-scroll { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 th, td { text-align: left; border-bottom: 1px solid var(--line); padding: .45rem .4rem; vertical-align: top; }
+.compare table { font-size: .84rem; }
+.compare th[scope="row"] { text-transform: none; letter-spacing: 0; font-size: .84rem; color: var(--ink); }
+.compare td:nth-child(3), .compare td:nth-child(4) { white-space: nowrap; }
 th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
 
 .corridor { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; counter-reset: c; }
